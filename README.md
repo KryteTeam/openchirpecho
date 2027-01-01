@@ -5,9 +5,7 @@ the backend for the ChirpEcho social media.
 if you are looking for the official website (instance) it is at [chirpecho.fun](https://chirpecho.fun/)  
 
 # hosting your own server
-download the latest release of the api, then copy it somewhere on your HTTP server.  
-then change server.php to have your mysql credentials.  
-you're ready to go!  
+follow [the setting up guide](SETTINGUP.md)  
 **and remember** you must have PHP installed and on!
 **AND REMEMBER** to follow the [instance guidelines](IGUIDELINES.md).
 
